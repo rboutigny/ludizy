@@ -1,0 +1,10 @@
+# Secrets et configuration locale
+app/config/config.php
+game-server/.env
+# Dépendances et fichiers générés
+game-server/node_modules/
+storage/logs/*
+storage/mails/*
+!storage/logs/.gitkeep
+!storage/mails/.gitkeep
+.DS_Store

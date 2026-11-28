@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /mon-compte/
+Disallow: /jeux/belote/table/
+Disallow: /admin/
+Disallow: /api/
+Sitemap: https://www.ludizy.com/sitemap.xml
